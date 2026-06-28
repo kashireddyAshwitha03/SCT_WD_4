@@ -34,4 +34,4 @@ SCT_WD_4/
 
 ## Author
 
-Kashireddy Ashwitha
+Ashwitha Kashireddy
