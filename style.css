@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#0077b6;
+    margin-bottom:25px;
+}
+
+.input-box{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr auto;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.input-box input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+}
+
+.input-box button{
+    background:#0077b6;
+    color:#fff;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.input-box button:hover{
+    background:#023e8a;
+}
+
+#taskList{
+    list-style:none;
+}
+
+.task{
+    background:#f8f9fa;
+    border-left:5px solid #0077b6;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.task.completed{
+    background:#d4edda;
+    border-left-color:#28a745;
+}
+
+.task.completed .task-text{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.task-info{
+    flex:1;
+}
+
+.task-text{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.task-date{
+    font-size:14px;
+    color:#666;
+    margin-top:5px;
+}
+
+.actions{
+    display:flex;
+    gap:8px;
+}
+
+.actions button{
+    border:none;
+    padding:10px;
+    border-radius:6px;
+    cursor:pointer;
+    color:white;
+    transition:.3s;
+}
+
+.complete-btn{
+    background:#28a745;
+}
+
+.complete-btn:hover{
+    background:#1f8a38;
+}
+
+.edit-btn{
+    background:#ffc107;
+    color:black;
+}
+
+.edit-btn:hover{
+    background:#e0a800;
+}
+
+.delete-btn{
+    background:#dc3545;
+}
+
+.delete-btn:hover{
+    background:#b52a37;
+}
+
+@media(max-width:700px){
+
+.input-box{
+    grid-template-columns:1fr;
+}
+
+.task{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.actions{
+    margin-top:15px;
+}
+
+.actions button{
+    width:60px;
+}
+
+}
